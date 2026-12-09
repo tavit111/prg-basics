@@ -1,0 +1,1 @@
+# teoria o programowanu funkcyjnym
